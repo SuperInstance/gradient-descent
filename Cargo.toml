@@ -1,0 +1,11 @@
+[package]
+name = "gradient-descent"
+version = "0.1.0"
+edition = "2021"
+description = "Numerical optimization with gradient descent, momentum, Adam, and backtracking line search"
+license = "MIT"
+repository = "https://github.com/SuperInstance/gradient-descent"
+keywords = ["optimization", "gradient-descent", "adam", "machine-learning", "math"]
+categories = ["mathematics", "algorithms", "science"]
+
+[dependencies]
